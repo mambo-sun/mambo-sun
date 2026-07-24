@@ -11,7 +11,7 @@ A live website for a San Francisco punk / power-pop band — built from scratch,
 
 **Live:** [johnnytheband.com](https://johnnytheband.com) · **Code:** [mambo-sun/johnny-site](https://github.com/mambo-sun/johnny-site)
 
-- Static front end in vanilla HTML, CSS, and JavaScript — no framework
+- Static front end in HTML, CSS, and JavaScript — no framework
 - Node/Express API backing a mailing-list signup, storing subscribers in MongoDB Atlas and sending automated welcome email through Brevo
 - A tour calendar built on hand-written date arithmetic rather than a calendar library, with modal show details and seeded filler artwork
 - An in-browser destruction game built with Kaplay, in which every sprite and every sound effect is generated procedurally at load time — the game ships with no asset files at all
